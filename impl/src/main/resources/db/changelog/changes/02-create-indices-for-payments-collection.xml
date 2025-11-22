@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+        xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd
+        http://www.liquibase.org/xml/ns/dbchangelog-ext
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+    <changeSet id="create_indices_for_payments_collection" author="Tsimafei Chabiaruk">
+        <ext:createIndex collectionName="payments" indexName="idx_payments_order_id">
+            <ext:key name="order_id" type="ASCENDING"/>
+        </ext:createIndex>
+
+        <ext:createIndex collectionName="payments" indexName="idx_payments_user_id">
+            <ext:key name="user_id" type="ASCENDING"/>
+        </ext:createIndex>
+
+        <ext:createIndex collectionName="payments" indexName="idx_payments_status">
+            <ext:key name="status" type="ASCENDING"/>
+        </ext:createIndex>
+
+        <ext:createIndex collectionName="payments" indexName="idx_payments_timestamp">
+            <ext:key name="timestamp" type="ASCENDING"/>
+        </ext:createIndex>
+
+        <ext:createIndex collectionName="payments" indexName="idx_payments_payment_amount">
+            <ext:key name="payment_amount" type="ASCENDING"/>
+        </ext:createIndex>
+    </changeSet>
+
+</databaseChangeLog>
