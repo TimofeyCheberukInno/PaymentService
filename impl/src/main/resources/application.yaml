@@ -9,3 +9,8 @@ spring:
   liquibase:
     change-log: classpath:/db/changelog/db.changelog-master.yaml
     enabled: true
+
+randomorg:
+  api:
+    uri: ${RANDOM_ORG_URI}
+    key: ${RANDOM_ORG_API_KEY}

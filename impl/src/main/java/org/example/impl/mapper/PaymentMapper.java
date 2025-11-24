@@ -1,7 +1,7 @@
 package org.example.impl.mapper;
 
-import org.example.impl.dto.PaymentRequestDto;
-import org.example.impl.dto.PaymentResponseDto;
+import org.example.impl.dto.payment.PaymentRequestDto;
+import org.example.impl.dto.payment.PaymentResponseDto;
 import org.example.impl.entity.Payment;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;

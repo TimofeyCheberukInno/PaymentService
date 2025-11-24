@@ -1,4 +1,4 @@
-package org.example.impl.dto;
+package org.example.impl.dto.payment;
 
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotNull;
