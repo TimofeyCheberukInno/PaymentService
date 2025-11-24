@@ -6,6 +6,7 @@ import org.example.impl.entity.Payment;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;
 import org.mapstruct.ReportingPolicy;
+import java.util.List;
 
 @Mapper(
         componentModel = MappingConstants.ComponentModel.SPRING,
@@ -15,4 +16,6 @@ public interface PaymentMapper {
     Payment toEntity(PaymentRequestDto paymentRequestDto);
 
     PaymentResponseDto toDto(Payment payment);
+
+    List<PaymentResponseDto> toDtoList(List<Payment> payments);
 }

@@ -21,10 +21,10 @@ public class Payment {
     private String id;
 
     @Field("order_id")
-    private String orderId;
+    private Long orderId;
 
     @Field("user_id")
-    private String userId;
+    private Long userId;
 
     @Field(targetType = FieldType.STRING)
     private PaymentStatus status = PaymentStatus.PENDING;

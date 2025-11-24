@@ -3,13 +3,13 @@ package org.example.impl.client;
 import org.example.impl.dto.randomApi.RandomApiRequest;
 import org.example.impl.dto.randomApi.RandomApiResponse;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
-import org.springframework.web.reactive.function.client.WebClient;
-import reactor.core.publisher.Mono;
 
 import java.util.Objects;
 import java.util.UUID;
 
+@Component
 public class RandomOrgClient {
     private final RestClient restClient;
     private final String apiKey;

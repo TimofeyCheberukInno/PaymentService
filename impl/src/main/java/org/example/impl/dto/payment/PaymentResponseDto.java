@@ -7,8 +7,8 @@ import java.time.LocalDateTime;
 
 public record PaymentResponseDto(
         String id,
-        String orderId,
-        String userId,
+        Long orderId,
+        Long userId,
         PaymentStatus status,
         LocalDateTime timestamp,
         BigDecimal amount

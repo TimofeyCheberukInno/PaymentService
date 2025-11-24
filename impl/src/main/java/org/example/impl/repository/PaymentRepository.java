@@ -11,8 +11,8 @@ import java.util.Optional;
 import java.util.List;
 
 public interface PaymentRepository extends MongoRepository<Payment, String> {
-    Optional<Payment> findByOrderId(String orderId);
-    Optional<Payment> findByUserId(String userId);
+    Optional<Payment> findByOrderId(Long orderId);
+    Optional<Payment> findByUserId(Long userId);
     List<Payment> findByStatusIn(List<PaymentStatus> statuses);
     @Aggregation(pipeline = {
             "{ $match: { timestamp: { $gte: ?0, $lte: ?1 } } }",
