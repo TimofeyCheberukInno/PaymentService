@@ -14,9 +14,10 @@ import java.time.LocalDateTime;
 
 @Document(collection = "payments")
 @Data
-@EqualsAndHashCode
+@EqualsAndHashCode(onlyExplicitlyIncluded = true)
 public class Payment {
     @Id
+    @EqualsAndHashCode.Include
     private String id;
 
     @Field("order_id")
